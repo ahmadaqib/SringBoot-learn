@@ -1,0 +1,10 @@
+.DS_Store
+.gradle-cache/
+
+be/.gradle/
+be/build/
+
+fe/.next/
+fe/node_modules/
+
+/docs

@@ -1,0 +1,13 @@
+{
+  "name": "batch-processing-engine",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev:be": "cd be && GRADLE_USER_HOME=../.gradle-cache ./gradlew bootRun --args='--spring.profiles.active=local'",
+    "test:be": "cd be && GRADLE_USER_HOME=../.gradle-cache ./gradlew test",
+    "build:be": "cd be && GRADLE_USER_HOME=../.gradle-cache ./gradlew build",
+    "dev:fe": "npm --prefix fe run dev",
+    "lint:fe": "npm --prefix fe run lint",
+    "build:fe": "npm --prefix fe run build"
+  }
+}
